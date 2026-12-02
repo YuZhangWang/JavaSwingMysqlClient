@@ -30,7 +30,7 @@
 | 原始目录 | `Java/17SwingMysqlClient` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaSwingMysqlClient`](https://github.com/YuZhangWang/JavaSwingMysqlClient) |
-| 配套博客 | [Swing Mysql Client](https://yuzhang.wang/project-java-swing-mysql-client/) |
+| 配套博客 | [Swing Mysql Client](https://yuzhang.wang/286-java-swing-mysql-client/) |
 
 ## 目录结构
 
@@ -126,7 +126,7 @@ public class Main
 
 ## 相关文章
 
-- 博客文章：[Swing Mysql Client](https://yuzhang.wang/project-java-swing-mysql-client/)
+- 博客文章：[Swing Mysql Client](https://yuzhang.wang/286-java-swing-mysql-client/)
 - GitHub 仓库：[JavaSwingMysqlClient](https://github.com/YuZhangWang/JavaSwingMysqlClient)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
